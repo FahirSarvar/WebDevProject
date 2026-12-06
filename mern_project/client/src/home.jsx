@@ -30,6 +30,7 @@ export default function Home() {
         <img src="/logo.png" alt="WebStars logo" className="hero-logo" />
         <h1>WebStars Task Management System</h1>
         <p>Organize your day, keep track of deadlines and never miss an important task again.</p>
+        <p>Final Release – Built by Team WebStars for COMP229.</p>
         {!auth ? (
           <div className="hero-buttons">
             <Link to="/signup" className="btn btn-light">Get started</Link>
